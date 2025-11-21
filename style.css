@@ -1,0 +1,204 @@
+@font-face {
+  font-family: "MyFont";
+  src: url("./font/Gobitta.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+.heading-text {
+  display: flexbox;
+  text-align: center;
+  align-items: center;
+  color: grey;
+  font-size: 70px;
+  padding-top: 200px;
+  font-family: "MyFont", sans-serif;
+}
+
+.heading-p {
+  display: flexbox;
+  text-align: center;
+  align-items: center;
+  color: grey;
+  font-size: 30px;
+  margin-top: 30px;
+  font-family: "ubuntu", sans-serif;
+}
+
+.topheader {
+  background-image: url(./images/backgroundorange.png);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+
+#intro {
+  background-image: url(./images/backgroundorangeflip.png);
+  background-position: center;
+  background-size: cover;
+  height: 100vh;
+}
+
+.hero-section {
+  position: relative;
+  height: 100vh;
+  background-image: url("background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.profile-pic {
+  position: absolute;
+
+  top: 5vh;
+  right: 18vw;
+
+  width: 180px;     
+  height: 180px;    
+
+  object-fit: cover;
+  border-radius: 10%;
+  border: 3px solid rgba(0, 0, 0, 0.6);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.resume,
+.whatdo,
+.children {
+  position: absolute;
+  color: white;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  background: rgba(67, 67, 67, 0.5);
+  padding: 10px;
+  border-radius: 10px;
+  display: inline-block;
+  font-family: "ubuntu", sans-serif;
+}
+
+
+.resume {
+  top: 5vh;
+  left: 10vw;
+}
+
+.whatdo {
+  top: 13vh;
+  left: 12vw;
+}
+
+.children {
+  top: 21vh;
+  left: 14vw;
+}
+
+@media (max-width: 768px) {
+
+  .profile-pic {
+    position: relative;   
+    margin: 0 auto;       
+    display: block;
+    top: 10px;            
+    right: 0;             
+  }
+
+  
+  .resume,
+  .whatdo,
+  .children {
+    position: relative;   
+    left: 0;
+    top: 20px;
+    margin: 0px auto;    
+    text-align: center;
+    display: block;
+    width: fit-content;
+  }
+}
+
+.my-skills {
+   position: relative;
+  height: 100vh;
+  background-image: url("./images/backgroundorange.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.skillsheader { 
+  display: flexbox;
+  text-align: center;
+  align-items: center;
+  color: grey;
+  font-size: 50px;
+  padding-top: 400px;
+  font-family: "MyFont", sans-serif;
+}
+
+/* Container: left image, right column */
+/* Center entire section horizontally */
+.musicskill {
+  display: flex;
+  justify-content: center;    /* <-- moves title+text column into the center */
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 20px;
+  width: 100%;                /* ensures centering works */
+  box-sizing: border-box;
+}
+
+/* Image stays on the left of the centered text */
+.guitarimg {
+  flex: 0 0 auto;
+  width: min(180px, 30vw);
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Right-hand vertical column */
+.music-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 350px;
+  text-align: left;
+}
+
+/* Title */
+.music {
+  color: white;
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  background: rgba(67, 67, 67, 0.5);
+  padding: 8px 15px;
+  border-radius: 10px;
+  white-space: nowrap;
+  font-family: "ubuntu", sans-serif;
+  width: fit-content;
+}
+
+/* Text */
+.musictext {
+  color: white;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  font-family: "ubuntu", sans-serif;
+}
+
+/* ===== Mobile stacking ===== */
+@media (max-width: 700px) {
+  .musicskill {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .guitarimg {
+    align-self: center;
+    width: min(220px, 60vw);
+  }
+
+  .music-info {
+    align-items: center;
+    text-align: center;
+  }
+}
